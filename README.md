@@ -1,15 +1,7 @@
 # Hi, I'm Alan França 👋
 ### Senior Fullstack Developer | Software Engineer | Infrastructure | AI-Integrations
 
-With **6+ years of experience**, located at ![Location](https://img.shields.io/badge/São_Paulo-Brazil-E0234E?style=flat-square&logo=googlemaps&logoColor=white), I specialize in building scalable, high-performance applications using the JavaScript/TypeScript ecosystem. My focus lies at the intersection of **Clean Architecture**, **TDD**, and **Cloud-Native Infrastructure**.
-
----
-
-### 🚀 Quick Stats
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=AlanJhonatan&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&cache_seconds=1800" alt="Alan's GitHub Stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AlanJhonatan&layout=compact&theme=dracula&hide=html,css&cache_seconds=1800" alt="Top Languages" />
-</div>
+With **6+ years of experience**, located at ![Location](https://img.shields.io/badge/São_Paulo-Brazil-E0234E?style=flat-square&logo=googlemaps&logoColor=white), I specialize in building scalable, high-performance applications using the JavaScript/TypeScript ecosystem.
 
 ---
 
@@ -46,9 +38,3 @@ With **6+ years of experience**, located at ![Location](https://img.shields.io/b
 - **LinkedIn:** [linkedin.com/in/AlanJhonatan](https://www.linkedin.com/in/AlanJhonatan/)
 - **Email:** [alan.amorim.franca@gmail.com](mailto:alan.amorim.franca@gmail.com)
 - **Soccer Team:** 🦅 Corinthians
-
----
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlanJhonatan&theme=dracula" alt="GitHub Streak" />
-</div>
